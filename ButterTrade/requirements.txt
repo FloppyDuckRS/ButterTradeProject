@@ -1,0 +1,27 @@
+# 🧈 ButterTrade Pro v8.0 - Python Dependencies
+
+# Core Framework
+streamlit>=1.37.0
+
+# Data & Finance
+yfinance>=0.2.36
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Charts & Visualization
+plotly>=5.18.0
+
+# HTTP Requests (for Alpha Vantage API)
+requests>=2.31.0
+
+# Date/Time handling
+python-dateutil>=2.8.2
+
+# AI Integration (v8.0)
+anthropic>=0.18.0
+
+# Database (stdlib — no install needed)
+# sqlite3
+
+# PostgreSQL (Railway production)
+psycopg2-binary>=2.9.9
